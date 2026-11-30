@@ -34314,8 +34314,8 @@
 		)
 		(symbol "TPS22918DBVR_0_0"
 			(rectangle
-				(start -10.16 -10.16)
-				(end 10.16 10.16)
+				(start -8.89 10.16)
+				(end 1.27 -1.27)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -34325,8 +34325,8 @@
 				)
 			)
 			(pin input line
-				(at -15.24 7.62 0)
-				(length 5.08)
+				(at -11.43 7.62 0)
+				(length 2.54)
 				(name "VIN"
 					(effects
 						(font
@@ -34343,8 +34343,8 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -7.62 180)
-				(length 5.08)
+				(at -3.81 -3.81 90)
+				(length 2.54)
 				(name "GND"
 					(effects
 						(font
@@ -34361,8 +34361,8 @@
 				)
 			)
 			(pin input line
-				(at -15.24 2.54 0)
-				(length 5.08)
+				(at -11.43 5.08 0)
+				(length 2.54)
 				(name "ON"
 					(effects
 						(font
@@ -34379,8 +34379,8 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -2.54 180)
-				(length 5.08)
+				(at 3.81 1.27 180)
+				(length 2.54)
 				(name "CT"
 					(effects
 						(font
@@ -34397,8 +34397,8 @@
 				)
 			)
 			(pin output line
-				(at 15.24 2.54 180)
-				(length 5.08)
+				(at 3.81 3.81 180)
+				(length 2.54)
 				(name "QOD"
 					(effects
 						(font
@@ -34415,8 +34415,8 @@
 				)
 			)
 			(pin output line
-				(at 15.24 7.62 180)
-				(length 5.08)
+				(at 3.81 7.62 180)
+				(length 2.54)
 				(name "VOUT"
 					(effects
 						(font
@@ -38212,6 +38212,205 @@
 					(effects
 						(font
 							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "XT30UPB-M"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at -3.81 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "XT30UPB-M"
+			(at -4.064 -7.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "footprint:AMASS_XT30UPB-M"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector: DC supply; socket; XT30; male; PIN: 2; on PCBs; THT; 15A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "amass"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "10.7mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "XT30UPB-M"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/XT30UPB-M/AMASS/view-part/"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(symbol "XT30UPB-M_0_0"
+			(rectangle
+				(start -3.81 -5.08)
+				(end 5.08 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -3.175 -0.3175)
+				(end -1.5875 0.3175)
+				(stroke
+					(width 0.1)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -3.175 -2.8575)
+				(end -1.5875 -2.2225)
+				(stroke
+					(width 0.1)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 5.08)
+				(name "N"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "N"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 0 0)
+				(length 5.08)
+				(name "P"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "P"
+					(effects
+						(font
+							(size 1.016 1.016)
 						)
 					)
 				)
