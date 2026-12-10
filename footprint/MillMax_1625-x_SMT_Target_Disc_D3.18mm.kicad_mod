@@ -15,4 +15,15 @@
 	(fp_circle (center 0 0) (end 1.9645 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "e0a95394-4b48-470c-af83-e7e86acb1e6b"))
 	(fp_circle (center 0 0) (end 1.9145 0) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS") (uuid "76b6600d-3c57-48cb-b780-937e0fd75239"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../kicad_lib2/3d/MillMax_1625_Target_D3.18_H1.5_placeholder.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

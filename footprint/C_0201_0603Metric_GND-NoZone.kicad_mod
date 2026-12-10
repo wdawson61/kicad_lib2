@@ -1,0 +1,140 @@
+(footprint "C_0201_0603Metric_GND-NoZone"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf) cattraxV2: pad 2 has no zone connection, for RF match caps whose ground is routed by hand (nRF54L ref config 1: C211 to VSS_PA, C212 to its own via island).")
+	(tags "capacitor")
+	(property "Reference" "REF**"
+		(at 0 -1.05)
+		(layer "F.SilkS")
+		(uuid "aac55033-14f5-4152-9f5c-bdcb7cb708aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_0201_0603Metric_GND-NoZone"
+		(at 0 1.05)
+		(layer "F.Fab")
+		(uuid "4b31908d-c327-4e86-9b1f-d368364a430b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e67197cb-afd4-4211-a371-4d15e7378a17")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3f387d9-a735-481b-9e80-84fa27ceed6e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6259d51d-0371-40ae-9983-c6d5d3fcb9a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.7 -0.35)
+		(end 0.7 0.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cfbc166b-eea6-4530-ae19-dcba95184cc9")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a7004ecd-0de3-461e-96bb-6266193d775d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.68)
+		(layer "F.Fab")
+		(uuid "3ead2add-5c26-42ab-97f9-9971d644951c")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -0.345 0)
+		(size 0.318 0.36)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1e627943-24ce-4c10-9c22-c82fbffb7893")
+	)
+	(pad "" smd roundrect
+		(at 0.345 0)
+		(size 0.318 0.36)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9fa65741-c2c2-434d-8180-93875a9f104b")
+	)
+	(pad "1" smd roundrect
+		(at -0.32 0)
+		(size 0.46 0.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "96265c02-503e-4cf4-bbbe-f2fb7a66bb70")
+	)
+	(pad "2" smd roundrect
+		(at 0.32 0)
+		(size 0.46 0.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(zone_connect 0)
+		(uuid "26403260-6bdb-401d-a27f-978e085bf6d8")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

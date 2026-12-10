@@ -76,4 +76,15 @@
 	(fp_line (start 2.36 2.36) (end 2.36 1.86) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "b63d80ae-896e-4b63-94fd-5e500d9495e9"))
 	(fp_circle (center -2.65 -2.2) (end -2.57 -2.2) (stroke (width 0.12) (type solid)) (fill yes) (layer "F.SilkS") (uuid "6e7019ba-ef54-42da-8629-f40592497bc3"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../kicad_lib2/3d/MIA-M10Q-00B.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

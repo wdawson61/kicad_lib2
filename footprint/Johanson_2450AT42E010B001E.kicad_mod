@@ -10,8 +10,8 @@
 	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9545ed89-fe38-4b3c-aec9-ec20928819a8") (effects (font (size 1 1) (thickness 0.15)) (hide yes)))
 	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "3c9d1395-5174-41d3-8a74-35a3fa0cf0d6") (effects (font (size 1 1) (thickness 0.15)) (hide yes)))
 	(attr smd)
-	(pad "4" smd rect (at -1.75 -0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "7a8f92a0-0bb6-4ff5-b836-6fcdea916561"))
-	(pad "3" smd rect (at 1.75 -0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "cf2ae85e-ae00-4e81-82d7-dd7139d53405"))
+	(pad "4" smd rect (at -1.75 -0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (zone_connect 2) (uuid "7a8f92a0-0bb6-4ff5-b836-6fcdea916561"))
+	(pad "3" smd rect (at 1.75 -0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (zone_connect 2) (uuid "cf2ae85e-ae00-4e81-82d7-dd7139d53405"))
 	(pad "1" smd rect (at -1.75 0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "2208b113-e7cc-4ec0-a8cf-ef64dee793ca"))
 	(pad "2" smd rect (at 1.75 0.8) (size 1.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "ea9c1a22-c6b8-4551-8f39-064494ab9986"))
 	(fp_rect (start -2.5 -1) (end 2.5 1) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "b96124d7-b472-4e18-9c0a-7214aacee49b"))
@@ -23,4 +23,15 @@
 	(zone (net 0) (net_name "") (layers "F.Cu") (uuid "6ec47404-1dae-4129-a880-f44514e4e018") (name "ANT24 top: no pour") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.25) (filled_areas_thickness no) (keepout (tracks allowed) (vias allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.5) (thermal_bridge_width 0.5)) (polygon (pts (xy -3.13 -1.4) (xy 3.13 -1.4) (xy 3.13 1.6) (xy -3.13 1.6))))
 	(zone (net 0) (net_name "") (layers "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu") (uuid "cce657e8-8461-491e-bf2f-f8dda1f6a264") (name "ANT24 inner: L6 is the ground") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.25) (filled_areas_thickness no) (keepout (tracks not_allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.5) (thermal_bridge_width 0.5)) (polygon (pts (xy -3.13 -1.4) (xy 3.13 -1.4) (xy 3.13 1.6) (xy -3.13 1.6))))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../kicad_lib2/3d/Johanson_2450AT42E010B001E_placeholder.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

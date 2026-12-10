@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "kicad-footprint-generator")
 	(layer "F.Cu")
-	(descr "Nordic nRF54L15/L10/L05 QFAA QFN48 6x6 mm, 0.4 mm pitch, exposed pad 4.6x4.6 (nRF54L DS v0.8 Fig 167 / Table 75). Pads from KiCad QFN-48 6x6 P0.4; EP widened to 4.6, 0.25 mm to the signal pads. Pin 32 VSS_PA joins the EP on the top layer.")
+	(descr "Nordic nRF54L15/L10/L05 QFAA QFN48 6x6 mm, 0.4 mm pitch, exposed pad 4.6x4.6 (nRF54L DS v0.8 Fig 167 / Table 75). Pads from KiCad QFN-48 6x6 P0.4; EP widened to 4.6, 0.25 mm to the signal pads. Pin 32 VSS_PA joins the EP on the top layer; pin 32 has no zone connection (only C211 and the EP connect to it).")
 	(tags "QFN 0.4 nRF54L15 nRF54L10 nRF54L05 QFAA")
 	(property "Reference" "REF**"
 		(at 0 -4.3 0)
@@ -527,6 +527,7 @@
 		(size 0.8 0.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
+		(zone_connect 0)
 	)
 	(pad "33" smd roundrect
 		(at 2.95 -1)

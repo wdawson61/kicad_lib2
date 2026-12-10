@@ -65,31 +65,8 @@
 			)
 		)
 	)
-	(fp_poly
-		(pts
-			(xy -0.745 -0.155) (xy -3.005 -0.155) (xy -3.005 -0.905) (xy -0.745 -0.905)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill solid)
-		(layer "F.Cu")
-		(uuid "1b163021-c249-4a53-b0a3-64d0413dcc30")
-	)
-	(fp_poly
-		(pts
-			(xy -0.745 0.905) (xy -1.365 0.905) (xy -1.365 4.245) (xy -3.005 4.245) (xy -3.005 3.605) (xy -2.005 3.605)
-			(xy -2.005 0.155) (xy -0.745 0.155)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill solid)
-		(layer "F.Cu")
-		(uuid "7cf18e50-f82d-4712-abcc-e4580804b206")
-	)
+	(pad "1" smd custom (at -1.875 -0.53) (size 0.2 0.2) (layers "F.Cu") (zone_connect 2) (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy 1.13 0.375) (xy -1.13 0.375) (xy -1.13 -0.375) (xy 1.13 -0.375)) (width 0) (fill yes))) (uuid "98557968-55e4-4bbb-9ce5-d4aa61c14f1c"))
+	(pad "2" smd custom (at -3.1 3.93) (size 0.2 0.2) (layers "F.Cu") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy 2.355 -3.025) (xy 1.735 -3.025) (xy 1.735 0.315) (xy -0.105 0.315) (xy -0.105 -0.325) (xy 1.095 -0.325) (xy 1.095 -3.775) (xy 2.355 -3.775)) (width 0) (fill yes))) (uuid "f1e5a6ec-f800-428b-86c6-6ecb736ff236"))
 	(fp_circle
 		(center -1.505 -1.575)
 		(end -1.405 -1.575)
@@ -197,6 +174,7 @@
 		(size 1.25 0.74)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.0508)
+		(zone_connect 2)
 		(thermal_bridge_angle 0)
 		(uuid "05fed273-6091-419e-8351-cabf4c68c9e8")
 	)
@@ -230,7 +208,7 @@
 		(keepout
 			(tracks not_allowed)
 			(vias not_allowed)
-			(pads not_allowed)
+			(pads allowed)
 			(copperpour not_allowed)
 			(footprints allowed)
 		)
@@ -243,6 +221,17 @@
 				(xy -1.37 4.24) (xy -1.37 0.9) (xy -0.75 0.9) (xy -0.75 0.16) (xy -2 0.16) (xy -2 3.61) (xy -3 3.61)
 				(xy -3 -0.16) (xy -0.75 -0.16) (xy -0.75 -0.9) (xy 0.75 -0.9) (xy 0.75 0.9) (xy 2 0.9) (xy 2 4.24)
 			)
+		)
+	)
+	(model "${KIPRJMOD}/../kicad_lib2/3d/ACAG0301-1575-T.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
 		)
 	)
 )
