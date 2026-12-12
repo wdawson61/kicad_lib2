@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Abracon ARJM11D7-114-AB-EW2 RJ45 magjack, 10/100 PoE, tab up, no EMI fingers, G:Y LEDs. Pads per ARJM11 rev G p15 (10 pins w/ LED, layout 7). Mating face at +Y (~17.25 from pin row, scaled from p10 side view). docs/ARJM11.pdf")
+	(descr "Abracon ARJM11D7-114-AB-EW2 RJ45 magjack, 10/100 PoE, tab up, no EMI fingers, G:Y LEDs. Pads per ARJM11 rev G p14 (10 pins w/ LED, pin layout 7): LED P11/P12 on P10 side, P13/P14 on P1 side, 13.57 apart, 2.54/4.57 below peg line; shield 15.50 apart, d1.60. Mating face at +Y (~17.25 from pin row, scaled from p10 side view). docs/ARJM11.pdf")
 	(tags "RJ45 magjack PoE Abracon ARJM11")
 	(property "Reference" "J**"
 		(at -5.715 -5.75 0)
@@ -288,7 +288,7 @@
 		(uuid "ced8f655-21d3-4794-a7d3-3806e1a2c698")
 	)
 	(pad "11" thru_hole circle
-		(at 1.01 8.38)
+		(at -12.5 8.89)
 		(size 1.7 1.7)
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
@@ -296,7 +296,7 @@
 		(uuid "268d35db-35d0-46fc-ab36-5c8b14d872e0")
 	)
 	(pad "12" thru_hole circle
-		(at 1.01 10.92)
+		(at -12.5 10.92)
 		(size 1.7 1.7)
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
@@ -304,7 +304,7 @@
 		(uuid "66c3c441-2dee-4c50-a5e5-a95330b106a2")
 	)
 	(pad "13" thru_hole circle
-		(at -12.44 8.38)
+		(at 1.07 8.89)
 		(size 1.7 1.7)
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
@@ -312,7 +312,7 @@
 		(uuid "b177c917-86fe-4473-bc63-a49d4c68f20e")
 	)
 	(pad "14" thru_hole circle
-		(at -12.44 10.92)
+		(at 1.07 10.92)
 		(size 1.7 1.7)
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
@@ -320,17 +320,17 @@
 		(uuid "329f8dfd-2a7a-4e14-a44a-463d53dc869b")
 	)
 	(pad "SH" thru_hole circle
-		(at -13.59 3.3)
+		(at -13.465 3.3)
 		(size 2.6 2.6)
-		(drill 1.7)
+		(drill 1.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "02cf5f1a-4db5-422d-a970-a66f631e2dd4")
 	)
 	(pad "SH" thru_hole circle
-		(at 2.16 3.3)
+		(at 2.035 3.3)
 		(size 2.6 2.6)
-		(drill 1.7)
+		(drill 1.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "ed9b65ae-825d-486e-a719-1c7f2e47ebcd")

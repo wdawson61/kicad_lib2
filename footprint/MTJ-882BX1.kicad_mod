@@ -1,0 +1,286 @@
+(footprint "MTJ-882BX1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Adam Tech MTJ-882BX1 RJ45 8P8C right angle, tab up, unshielded, no LED. From datasheet rev B 7/20/18 recommended PCB layout. Front (plug) face at y=+8.30")
+	(tags "RJ45 8P8C tab up")
+	(property "Reference" "REF**"
+		(at -3.57 -6.05 0)
+		(layer "F.SilkS")
+		(uuid "4c2fae87-ba5e-4d15-8b2e-3b95a204f954")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MTJ-882BX1"
+		(at -3.57 9.8 0)
+		(layer "F.Fab")
+		(uuid "5fa66857-ca37-40f3-9443-5a53bb43c432")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.adam-tech.com"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb29c696-6633-42ff-ad6f-f4cf13d8214c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "RJ45 8P8C RA tab up"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b0e9dc5-4ed8-47cf-8553-c75f6fb95b7f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -11.07 -4.55)
+		(end 3.93 -4.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05113117-e9a5-4451-bdbb-712374528a81")
+	)
+	(fp_line
+		(start 3.93 -4.55)
+		(end 3.93 8.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97964763-ed1e-47ff-a6dd-e40796b78695")
+	)
+	(fp_line
+		(start 3.93 8.3)
+		(end -11.07 8.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85258f39-6660-4fe4-b830-937e5ff77d7d")
+	)
+	(fp_line
+		(start -11.07 8.3)
+		(end -11.07 -4.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d162c3a6-17fb-4d09-bbac-df0e367da346")
+	)
+	(fp_line
+		(start -11.07 8.3)
+		(end 3.93 8.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad61995f-9d4b-42e7-85e9-6d8df9ebb738")
+	)
+	(fp_line
+		(start -11.19 -4.67)
+		(end 4.05 -4.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "25356770-0078-45b4-bfe5-4888cac59735")
+	)
+	(fp_line
+		(start 4.05 -4.67)
+		(end 4.05 8.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cb1eb521-5519-4618-a266-611d81f961c4")
+	)
+	(fp_line
+		(start 4.05 8.42)
+		(end -11.19 8.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "334b113c-3e1a-4b22-84de-474e918396a9")
+	)
+	(fp_line
+		(start -11.19 8.42)
+		(end -11.19 -4.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78c0b81d-91d8-4a34-875c-35bb3b6c5d7d")
+	)
+	(fp_line
+		(start -12.4 -5.05)
+		(end 5.26 -5.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "78a41291-7a6d-4160-b6cd-2536f5826ef9")
+	)
+	(fp_line
+		(start 5.26 -5.05)
+		(end 5.26 8.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1be6feec-7eec-4666-b777-7c4ab99632b6")
+	)
+	(fp_line
+		(start 5.26 8.8)
+		(end -12.4 8.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b4f6b404-7bf1-4b02-9375-0b880592d327")
+	)
+	(fp_line
+		(start -12.4 8.8)
+		(end -12.4 -5.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1f365a5a-c0fc-4d2c-b08a-683c15cbb421")
+	)
+	(fp_text user "FRONT / PLUG FACE"
+		(at -3.57 7.300000000000001 0)
+		(layer "F.Fab")
+		(uuid "fea0f584-4aac-4ec3-b369-003947f417c6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -0.0 0.0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "df919b72-7100-4dd8-bd1e-d3aeedfb04c5")
+	)
+	(pad "3" thru_hole circle
+		(at -2.04 0.0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "11f11e68-3f6e-48bc-8cfe-2825e99eb686")
+	)
+	(pad "5" thru_hole circle
+		(at -4.08 0.0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0f9dd837-d6fe-406d-ad91-eb689c23d2eb")
+	)
+	(pad "7" thru_hole circle
+		(at -6.12 0.0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6e519af2-5e0e-47cb-9b4b-2014e877bf48")
+	)
+	(pad "2" thru_hole circle
+		(at -1.02 -2.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e91bd1e6-5bc2-42dc-841a-0a2516669759")
+	)
+	(pad "4" thru_hole circle
+		(at -3.06 -2.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b6cacb9f-6c23-40c5-9d37-b4bf4153179e")
+	)
+	(pad "6" thru_hole circle
+		(at -5.1 -2.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0bf1102-4621-476a-aa99-9068de1607ba")
+	)
+	(pad "8" thru_hole circle
+		(at -7.14 -2.54)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1b40144d-4a8c-48e1-9cff-b80b8a41cae7")
+	)
+	(pad "" np_thru_hole circle
+		(at -11.07 2.3)
+		(size 2.36 2.36)
+		(drill 2.36)
+		(layers "*.Cu" "*.Mask")
+		(uuid "52bcc9d5-b7f1-426b-aa89-e49eb591ee77")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.93 2.3)
+		(size 2.36 2.36)
+		(drill 2.36)
+		(layers "*.Cu" "*.Mask")
+		(uuid "568dec6d-1b39-4f8b-8a4f-8f261573bc47")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libs/3d/mtj-882bx1-model.step"
+			(offset
+				(xyz -3.6 -8.3 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
+)
